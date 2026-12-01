@@ -6,3 +6,5 @@ data/cache/
 __pycache__/
 *.pyc
 .env
+powerbi/data/
+powerbi/*.pdf

@@ -16,6 +16,17 @@ counties weakly — weakest at the part funding decisions use.**
 
 ---
 
+## Power BI dashboard
+
+The test on one page, built from [`powerbi/prepare.py`](powerbi/prepare.py), which reads the same
+generated results module as the site, so every figure matches [`FINDINGS.md`](FINDINGS.md): no hazard
+clears the 0.5 bar set in advance, 29% of the index cannot be tested, the index beats the past decade
+at sizing losses (8 of 11 hazards) more often than at locating them (4 of 11), and on flood the two
+record-keepers agree at only 0.40. Open [`powerbi/Actuary Dashboard.pbix`](powerbi/) in the free
+Power BI Desktop to explore it.
+
+![Actuary dashboard](powerbi/actuary-dashboard.png)
+
 ## The question
 
 The National Risk Index gives every county an Expected Annual Loss in dollars —
